@@ -59,6 +59,8 @@ return [
             'throw' => false,
             'report' => false,
         ],
+
+        //Aqui agregamos el disco de b2. Al ser compatible con la api de s3 la mayoria de cosas son iguales
         'b2' => [
             'driver'   => 's3',
             'key'      => env('B2_KEY_ID'),
